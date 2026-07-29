@@ -29,13 +29,3 @@ Questions or feedback: [q.infinitylab@gmail.com](mailto:q.infinitylab@gmail.com)
 *FIRE Mileage helps you keep records and estimate the standard-mileage deduction. It is
 not tax advice; consult a tax professional about your situation. Part of the FIRE app
 series.*
-
-## Feedback pipeline (developer note)
-
-In-app feedback posts to the shared Cloudflare Worker
-(`qinfinitylab/feedback-worker`) which files labeled issues in this repo and
-commits assets under `feedback-assets/`. App-side config:
-`Features/Feedback/FeedbackClient.swift`. Secrets and rotation notes:
-FIRE-Biz-iOS `docs/deploy.md`. Before the next App Store submission, declare
-Diagnostics → "Other Diagnostic Data" and User Content → "Other User Content"
-(not linked, App Functionality) in the privacy label.
