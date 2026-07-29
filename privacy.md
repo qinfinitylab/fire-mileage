@@ -44,4 +44,4 @@ including children.
 
 **Changes.** We may update this policy; the "Last updated" date will change accordingly.
 
-**Contact.** [chenqingtian@gmail.com](mailto:chenqingtian@gmail.com)
+**Contact.** [q.infinitylab@gmail.com](mailto:q.infinitylab@gmail.com)
