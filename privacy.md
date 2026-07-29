@@ -5,12 +5,13 @@ permalink: /privacy/
 
 # Privacy Policy — FIRE Mileage
 
-*Last updated: 2026-06-28*
+*Last updated: 2026-07-16*
 
 FIRE Mileage is designed to keep your data private.
 
-**Data we collect: None.** FIRE Mileage has no user accounts, no analytics, no
-advertising, and no third-party tracking. We, the developer, never receive your data.
+**Data we collect: none, except feedback you choose to send us.** FIRE Mileage has no user accounts, no analytics, no
+advertising, and no third-party tracking. Outside of feedback you choose to send us, we, the developer, never
+receive your data.
 
 **Where your data lives.** All data you enter (vehicles, trips, odometer readings,
 entities, and rates) is stored locally on your device. If you have iCloud enabled, the
@@ -24,6 +25,15 @@ your coordinates into a street address, the app asks Apple's mapping service, th
 system service Apple Maps uses; this is covered by Apple's Privacy Policy. Your location
 is never sent to us, the developer. The app is fully functional with Location Services
 turned off.
+
+**Feedback you choose to send.** If you submit a bug report or feature request
+(Settings ▸ Feedback), the app sends us the contents of the form — your
+message, any images you attach, and your email if you provide it — plus basic
+device information (device model, iOS version, app version, language, and
+whether iCloud is on). Bug reports also include item counts (never odometer
+readings, amounts, or trip details), shown in the form before you send. A
+random identifier is included and used only to rate-limit submissions.
+Nothing is sent unless you tap Send.
 
 **Data you export.** When you use the CSV export feature, files are created on your
 device and shared only where you choose to send them (Files, iCloud Drive, AirDrop,
