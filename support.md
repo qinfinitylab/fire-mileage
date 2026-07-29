@@ -5,7 +5,7 @@ permalink: /support/
 
 # FIRE Mileage — Support
 
-Need help or have feedback? Email **[chenqingtian@gmail.com](mailto:chenqingtian@gmail.com)**
+Need help or have feedback? Email **[q.infinitylab@gmail.com](mailto:q.infinitylab@gmail.com)**
 and I'll get back to you.
 
 ## Getting started
